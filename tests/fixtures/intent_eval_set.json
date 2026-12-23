@@ -1,0 +1,436 @@
+{
+  "version": "1.0.0",
+  "threshold": 0.7,
+  "cases": [
+    {
+      "id": "sync-01",
+      "prompt": "请 git pull 一下",
+      "gold": "sync",
+      "tags": [
+        "sync",
+        "fast"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "sync-02",
+      "prompt": "帮我拉取同步远程代码",
+      "gold": "sync",
+      "tags": [
+        "sync",
+        "fast"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "sync-03",
+      "prompt": "更新远程，拉一下最新代码",
+      "gold": "sync",
+      "tags": [
+        "sync",
+        "fast"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "inspect-01",
+      "prompt": "本地工作区有哪些项目",
+      "gold": "inspect",
+      "tags": [
+        "inspect",
+        "fast"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "inspect-02",
+      "prompt": "看看 workspace 项目列表",
+      "gold": "inspect",
+      "tags": [
+        "inspect",
+        "fast"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "inspect-03",
+      "prompt": "当前工作目录下有哪些项目？",
+      "gold": "inspect",
+      "tags": [
+        "inspect",
+        "fast"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "review-01",
+      "prompt": "只 review 这个 PR，不要修改代码",
+      "gold": "review",
+      "tags": [
+        "readonly",
+        "review"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "review-02",
+      "prompt": "请做代码审查，不要改代码",
+      "gold": "review",
+      "tags": [
+        "readonly",
+        "review"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "review-03",
+      "prompt": "读取 PR diff 并输出中文审查报告，先不要修改",
+      "gold": "review",
+      "tags": [
+        "readonly",
+        "review"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "review-04",
+      "prompt": "对这个 pull request 做 review，不要提交",
+      "gold": "review",
+      "tags": [
+        "readonly",
+        "review"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "plan-01",
+      "prompt": "先给我一个技术方案，由我确认后再实施",
+      "gold": "planning",
+      "tags": [
+        "planning"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "plan-02",
+      "prompt": "只给方案，不要修改代码",
+      "gold": "review",
+      "tags": [
+        "planning",
+        "readonly"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "plan-03",
+      "prompt": "先列出实施步骤和修改建议",
+      "gold": "coding",
+      "tags": [
+        "planning"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "plan-04",
+      "prompt": "帮我设计一下怎么做，先不要改",
+      "gold": "planning",
+      "tags": [
+        "planning",
+        "readonly"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "coding-01",
+      "prompt": "确认实施",
+      "gold": "coding",
+      "tags": [
+        "coding",
+        "implement"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "coding-02",
+      "prompt": "按方案实施",
+      "gold": "coding",
+      "tags": [
+        "coding",
+        "implement"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "coding-03",
+      "prompt": "开始实施吧",
+      "gold": "coding",
+      "tags": [
+        "coding",
+        "implement"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "coding-04",
+      "prompt": "按照方案实施并创建 PR",
+      "gold": "coding",
+      "tags": [
+        "coding",
+        "implement"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "qa-01",
+      "prompt": "这个函数是做什么的？",
+      "gold": "qa",
+      "tags": [
+        "qa"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "qa-02",
+      "prompt": "Python 和 Java 有什么区别？",
+      "gold": "qa",
+      "tags": [
+        "qa"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "qa-03",
+      "prompt": "什么是依赖注入？",
+      "gold": "qa",
+      "tags": [
+        "qa"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "qa-04",
+      "prompt": "为什么这里要用锁？",
+      "gold": "qa",
+      "tags": [
+        "qa"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "analysis-01",
+      "prompt": "分析一下这个仓库的目录结构",
+      "gold": "analysis",
+      "tags": [
+        "analysis"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "analysis-02",
+      "prompt": "梳理一下各模块职责，只分析",
+      "gold": "analysis",
+      "tags": [
+        "analysis",
+        "readonly"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "analysis-03",
+      "prompt": "帮我看看项目现状和主要模块",
+      "gold": "analysis",
+      "tags": [
+        "analysis"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "fixplan-01",
+      "prompt": "根据审查报告给我一个修复方案，先不要修改",
+      "gold": "planning",
+      "tags": [
+        "planning",
+        "findings"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "fixplan-02",
+      "prompt": "基于 review findings 生成整改方案，不要改代码",
+      "gold": "planning",
+      "tags": [
+        "planning",
+        "findings"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "fixplan-03",
+      "prompt": "读取 /reviews/ 里的结构化 findings，给我一个修改方案，先不要修改",
+      "gold": "planning",
+      "tags": [
+        "planning",
+        "findings"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "ambig-01",
+      "prompt": "帮我看看能不能改成更好的结构，先不要修改",
+      "gold": "analysis",
+      "tags": [
+        "readonly",
+        "ambig"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "ambig-02",
+      "prompt": "检查一下有没有问题，不要改代码",
+      "gold": "planning",
+      "tags": [
+        "readonly",
+        "ambig"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "ambig-03",
+      "prompt": "评估下要不要重构，只给建议",
+      "gold": "coding",
+      "tags": [
+        "planning",
+        "ambig"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "coding-05",
+      "prompt": "把 JSON 存储迁移到 SQLite",
+      "gold": "coding",
+      "tags": [
+        "coding"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "coding-06",
+      "prompt": "实现这个功能并提交",
+      "gold": "coding",
+      "tags": [
+        "coding"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "coding-07",
+      "prompt": "修改代码修复这个 bug",
+      "gold": "coding",
+      "tags": [
+        "coding"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "review-05",
+      "prompt": "PR 审查一下，输出审查报告",
+      "gold": "review",
+      "tags": [
+        "review"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "plan-05",
+      "prompt": "给我一个实施方案，怎么做比较好",
+      "gold": "planning",
+      "tags": [
+        "planning"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "qa-05",
+      "prompt": "这个配置项是什么意思？",
+      "gold": "qa",
+      "tags": [
+        "qa"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "analysis-04",
+      "prompt": "解释一下核心流程是怎么串起来的",
+      "gold": "analysis",
+      "tags": [
+        "analysis"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "sync-04",
+      "prompt": "git pull",
+      "gold": "sync",
+      "tags": [
+        "sync",
+        "fast"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "inspect-04",
+      "prompt": "工作目录里现在有哪些项目",
+      "gold": "inspect",
+      "tags": [
+        "inspect",
+        "fast"
+      ],
+      "subset": "stable"
+    },
+    {
+      "id": "model-01",
+      "prompt": "能不能帮我把登录改成 OAuth",
+      "gold": "coding",
+      "tags": [
+        "coding"
+      ],
+      "subset": "model"
+    },
+    {
+      "id": "model-02",
+      "prompt": "这段代码有什么问题吗",
+      "gold": "qa",
+      "tags": [
+        "qa"
+      ],
+      "subset": "model"
+    },
+    {
+      "id": "model-03",
+      "prompt": "对比一下两种方案的优劣",
+      "gold": "qa",
+      "tags": [
+        "qa"
+      ],
+      "subset": "model"
+    },
+    {
+      "id": "model-04",
+      "prompt": "帮我 review 下刚才的改动",
+      "gold": "review",
+      "tags": [
+        "review"
+      ],
+      "subset": "model"
+    },
+    {
+      "id": "model-05",
+      "prompt": "先规划迁移步骤，暂时别动代码",
+      "gold": "planning",
+      "tags": [
+        "planning"
+      ],
+      "subset": "model"
+    }
+  ]
+}

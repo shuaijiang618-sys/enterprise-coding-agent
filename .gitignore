@@ -1,0 +1,30 @@
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+.venv-mac/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / frontend build
+ui/node_modules/
+ui/dist/
+ui/.tanstack/tmp/
+ui/tsconfig.tsbuildinfo
+ui/.output/
+
+# Runtime / local data
+logs/
+data/
+.tmp_fetch_url_workspace/
+
+# IDE / OS / local agent settings
+.idea/
+.DS_Store
+.claude/settings.local.json
