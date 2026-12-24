@@ -99,5 +99,5 @@ logs\agent-runs-YYYY-MM-DD.log   Agent 任务运行日志，包括 clone、测�
 当前真实验收仓库：
 
 ```text
-https://gitee.com/msb-goldbin/ai_coding
+https://gitee.com/jss1998/ai-project
 ```

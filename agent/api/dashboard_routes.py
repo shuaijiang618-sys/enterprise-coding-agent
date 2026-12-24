@@ -49,7 +49,7 @@ from agent.tools.gitee_api import parse_gitee_repo_url
 dashboard_router = APIRouter(prefix="/dashboard/api")
 
 # 页面首次打开或用户没有填写仓库时使用的默认 Gitee 仓库。
-DEFAULT_REPO_URL = "https://gitee.com/msb-goldbin/ai_coding.git"
+DEFAULT_REPO_URL = "https://gitee.com/jss1998/ai-project.git"
 
 
 def _normalize_dashboard_repo_url(repo: str | None, *, fallback: str | None = None) -> str:

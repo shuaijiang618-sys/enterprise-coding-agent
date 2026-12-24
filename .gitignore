@@ -8,12 +8,14 @@
 __pycache__/
 *.pyc
 *.pyo
+*.egg-info/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 
 # Node / frontend build
 ui/node_modules/
+ui/package-lock.json
 ui/dist/
 ui/.tanstack/tmp/
 ui/tsconfig.tsbuildinfo

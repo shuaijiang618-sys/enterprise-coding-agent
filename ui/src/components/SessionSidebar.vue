@@ -29,10 +29,6 @@ function confirmDelete(thread) {
 
 <template>
   <aside class="sidebar">
-    <div class="brand">
-      <img src="/mashibing_logo.svg" alt="码士集团" />
-    </div>
-
     <button class="new-button" :disabled="disabled" @click="$emit('new-thread')">
       + 新任务
     </button>
